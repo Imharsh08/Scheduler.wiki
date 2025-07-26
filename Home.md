@@ -41,6 +41,9 @@ Explore the sidebar for:
 - **Setup & Installation**
 - **Feature Guides**  
   [🖥️ Application Preview](https://drive.google.com/file/d/1C5Mi6rCWHeF6gkT1y-u82rSfPYy5XbtS/view?usp=sharing)
+  [Gantt Chart View](https://drive.google.com/file/d/1Ha3AE8MLvtHtzWMSqQtKpWqJqZ5cnIyG/view?usp=sharing)
+  [Scheduled Tasks Preview](https://drive.google.com/file/d/148GINagfWM8kLNTtoR3Va8CfadNkBrLf/view?usp=sharing)
+  [Calendar Preview](https://drive.google.com/file/d/15UnL2f-SW_fgZZvF2WGP52y3YG886oZp/view?usp=sharing)
 - **API Documentation**
 - **Contribution Guidelines**
 
