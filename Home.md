@@ -52,14 +52,3 @@ We encourage open collaboration!
 If you have questions, ideas, or expertise to share, join our discussions and contribute to the project.
 
 ---
-
-<div align="center">
-
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-614ae0?style=for-the-badge&logo=github)](https://github.com/Imharsh08/Scheduler)
-[![Wiki](https://img.shields.io/badge/Wiki-Explore-6ee7b7?style=for-the-badge)](https://github.com/Imharsh08/Scheduler/wiki)
-[![Contact](https://img.shields.io/badge/Contact-Email-e4e4e4?style=for-the-badge)](mailto:your@email.com)
-
-<sub>
-&copy; 2025 Imharsh08 &mdash; All rights reserved.
-</sub>
-</div>
